@@ -1,0 +1,34 @@
+global-tides.c.tags:	\
+	/home/life/basilisk/src/grid/multigrid.h \
+	/home/life/basilisk/src/spherical.h \
+	/home/life/basilisk/src/layered/hydro.h \
+	/home/life/basilisk/src/layered/implicit.h \
+	/home/life/basilisk/src/equilibrium_tide.h \
+	/home/life/basilisk/src/layered/coriolis.h \
+	/home/life/basilisk/src/terrain.h \
+	/home/life/basilisk/src/layered/perfs.h \
+	/home/life/basilisk/src/harmonic.h \
+	/home/life/basilisk/src/poisson.h \
+	/home/life/basilisk/src/utils.h \
+	/home/life/basilisk/src/run.h \
+	/home/life/basilisk/src/layered/diffusion.h \
+	/home/life/basilisk/src/elevation.h \
+	/home/life/basilisk/src/gauges.h \
+	/home/life/basilisk/src/poisson.h \
+	/home/life/basilisk/src/utils.h \
+	/home/life/basilisk/src/output.h \
+	/home/life/basilisk/src/grid/gpu/output.h \
+	/home/life/basilisk/src/grid/layers.h \
+	/home/life/basilisk/src/grid/foreach_cell.h \
+	/home/life/basilisk/src/grid/neighbors.h \
+	/home/life/basilisk/src/grid/variables.h \
+	/home/life/basilisk/src/grid/multigrid-common.h \
+	/home/life/basilisk/src/grid/multigrid-mpi.h \
+	/home/life/basilisk/src/grid/variables.h \
+	/home/life/basilisk/src/grid/cartesian-common.h \
+	/home/life/basilisk/src/grid/events.h \
+	/home/life/basilisk/src/grid/fpe.h \
+	/home/life/basilisk/src/grid/stencils.h \
+	/home/life/basilisk/src/khash.h \
+	/home/life/basilisk/src/common.h \
+

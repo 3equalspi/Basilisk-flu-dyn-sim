@@ -1,0 +1,21 @@
+bflux.h.tags:	\
+	/home/life/basilisk/src/grid/quadtree.h \
+	/home/life/basilisk/src/grid/tree.h \
+	/home/life/basilisk/src/grid/mempool.h \
+	/home/life/basilisk/src/grid/memindex/virtual.h \
+	/home/life/basilisk/src/grid/layers.h \
+	/home/life/basilisk/src/grid/foreach_cell.h \
+	/home/life/basilisk/src/grid/neighbors.h \
+	/home/life/basilisk/src/grid/variables.h \
+	/home/life/basilisk/src/grid/tree-common.h \
+	/home/life/basilisk/src/grid/tree-mpi.h \
+	/home/life/basilisk/src/grid/balance.h \
+	/home/life/basilisk/src/grid/multigrid-common.h \
+	/home/life/basilisk/src/grid/variables.h \
+	/home/life/basilisk/src/grid/cartesian-common.h \
+	/home/life/basilisk/src/grid/events.h \
+	/home/life/basilisk/src/grid/fpe.h \
+	/home/life/basilisk/src/grid/stencils.h \
+	/home/life/basilisk/src/khash.h \
+	/home/life/basilisk/src/common.h \
+
